@@ -1,0 +1,13 @@
+# clasp認証情報（絶対にGitに含めない）
+.clasprc.json
+
+# ログ
+npm-debug.log
+yarn-error.log
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
